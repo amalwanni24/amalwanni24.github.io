@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me | Ayman's Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="editor-window">
+
+  <div class="titlebar">
+    <div class="dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="tabs">
+    <a href="index.html" class="tab">Home</a>
+    <a href="contact.html" class="tab active">Contact</a>
+  </div>
+
+  <div class="editor-body">
+    <div class="code">
+
+      <div class="line blank"><span class="line-content">&nbsp;</span></div>
+
+      <div class="line">
+        <div class="line-content">
+          <h1 class="name">Contact Me</h1>
+          <p class="meta-line">Fill in the form below and hit submit — I'll get back to you.</p>
+        </div>
+      </div>
+
+      <div class="line section-gap">
+        <div class="line-content">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName">
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email">
+            </div>
+
+            <div class="field">
+              <label for="country">Country</label>
+              <select id="country" name="country">
+                <option value="">Select your country</option>
+                <option>Jordan</option>
+                <option>Saudi Arabia</option>
+                <option>United Arab Emirates</option>
+                <option>Egypt</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="comments">Comments</label>
+              <textarea id="comments" name="comments"></textarea>
+            </div>
+
+            <div>
+              <button type="submit" class="btn">Submit</button>
+            </div>
+
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
